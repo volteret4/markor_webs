@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>the one and only one huan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">← índice</a></nav>
+<header><h1>the one and only one huan</h1>
+<div class="botones"><button onclick="todo(true)">abrir todo</button><button onclick="todo(false)">cerrar todo</button></div>
+</header>
+<main>
+<details id="19-dic" open>
+<summary><h2>19 Dic</h2><a class="ancla" href="#19-dic">#</a></summary>
+<div class="contenido"><h2>Nic Fanciulli ¡¡7 h!!</h2>
+<p>techouse, house disco</p>
+<p><a href="https://www.youtube.com/watch?v=k4ReV-qmX1A" target="_blank" rel="noopener">https://www.youtube.com/watch?v=k4ReV-qmX1A</a><span class="embed yt"><iframe src="https://www.youtube-nocookie.com/embed/k4ReV-qmX1A" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe></span></p></div>
+</details>
+</main>
+<script>
+function todo(abrir) { document.querySelectorAll('details').forEach(d => d.open = abrir); }
+if (location.hash) { const d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') d.open = true; }
+</script>
+</body>
+</html>

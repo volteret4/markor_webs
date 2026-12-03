@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>markor webs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><h1>markor webs</h1>
+<div class="botones" hidden><button onclick="todo(true)">abrir todo</button><button onclick="todo(false)">cerrar todo</button></div>
+</header>
+<main>
+<ul class="indice">
+<li><a href="the_one_and_only_one_huan.html">the one and only one huan</a></li>
+</ul>
+</main>
+<script>
+function todo(abrir) { document.querySelectorAll('details').forEach(d => d.open = abrir); }
+if (location.hash) { const d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') d.open = true; }
+</script>
+</body>
+</html>
