@@ -7,6 +7,8 @@
 - Nitsa Club Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain
 - 18:00 - 23:00
 - house, disco, funk
+- https://www.youtube.com/watch?v=YDJEo-rQrfw
+- https://www.youtube.com/watch?v=IC5EOU0vZjw
 
 # 6 Dic, domingo puente
 
@@ -101,3 +103,5 @@
 - The Bassement
 - 23:00
 - house, pop electrónico, electro
+- https://www.youtube.com/watch?v=UDnxoiOWc
+- https://www.youtube.com/watch?v=XobNGOQw7hI
