@@ -105,3 +105,27 @@
 - house, pop electrónico, electro
 - https://www.youtube.com/watch?v=UDnxoiOWc
 - https://www.youtube.com/watch?v=XobNGOQw7hI
+
+# Discotecas
+
+## The Basseent
+
+https://bassmntclub.com/tickets/
+5 enero
+
+## Mondo disko
+
+https://www.mondodisko.es/eventos/
+solo hasta 5 Enero.
+
+## Cadavra
+
+https://cadavraclub.com/#
+solo hasta 17/12
+Instagram hasta 31/12 wtf https://www.instagram.com/cadavra.club
+Las fiestas Anfang test pintan bien
+
+## Lulaclub
+
+https://ra.co/clubs/191737/events?page=2
+hasta finales enero
