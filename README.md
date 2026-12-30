@@ -2,6 +2,22 @@
 
 Notas en Markdown (Markor) → web estática para GitHub Pages.
 
+**[Instalación](#instalación)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/markor_webs/)
+
+## Instalación
+
+```bash
+git clone https://github.com/volteret4/markor_webs.git && cd markor_webs
+```
+
+```bash
+pip install markdown requests
+```
+
+## Uso
+
+**Versión pública:** <https://volteret4.github.io/markor_webs/>. Deja tus notas `.md` en esta carpeta y genera la web:
+
 ```bash
 ./build.py
 ```
